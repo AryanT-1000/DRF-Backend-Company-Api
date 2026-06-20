@@ -47,7 +47,10 @@ class Employee(models.Model):
         ('HR', 'Human Resources'),
         ('FIN', 'Finance'),
         ('DEV', 'Developers'),
-        ('DES', 'Design')
+        ('DES', 'Design'),
+        ('SOC', 'Security Operations Center'),
+        ('CC', 'Command and Control'),
+        ('CERT', 'Computer Emergency Response Team'),
     ]
 
     emp_dept = models.CharField(max_length=3, choices=dept_choices, null=True, blank=True)
